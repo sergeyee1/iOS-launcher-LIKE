@@ -4,7 +4,6 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.platform.ContextCompat
 import androidx.compose.ui.platform.LocalContext
 import com.example.ioslauncher.model.AppInfo
 import com.example.ioslauncher.ui.component.AppGridPager

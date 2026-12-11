@@ -1,12 +1,16 @@
 package com.example.ioslauncher.ui.component
 
 import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import com.example.ioslauncher.model.AppInfo
 
@@ -78,12 +82,12 @@ fun AppGridPager(
                 horizontalArrangement = Arrangement.Center
             ) {
                 repeat(pageCount) { iteration ->
-                    val color = if (pagerState.currentPage == iteration) androidx.compose.ui.graphics.Color.White else androidx.compose.ui.graphics.Color.White.copy(alpha = 0.4f)
-                    androidx.compose.foundation.Box(
+                    val color = if (pagerState.currentPage == iteration) Color.White else Color.White.copy(alpha = 0.4f)
+                    Box(
                         modifier = Modifier
                             .padding(4.dp)
                             .size(6.dp)
-                            .clip(androidx.compose.foundation.shape.CircleShape)
+                            .clip(CircleShape)
                             .background(color)
                     )
                 }
